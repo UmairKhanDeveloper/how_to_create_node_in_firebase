@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1029340549909",
+    "project_id": "fir-jetpackcompose-ff22c",
+    "storage_bucket": "fir-jetpackcompose-ff22c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029340549909:android:7b28277b7254261948cf1c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_jetpack_copmse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrREgDhT7JPCRJUoWZD78TEyECWIuBy8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
